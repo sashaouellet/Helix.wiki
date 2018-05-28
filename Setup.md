@@ -18,3 +18,4 @@ There are a few environment variables and files that need to be created prior to
 
 Once these are set, you should also append $HELIX_BIN (%HELIX_BIN% on Windows) to your PATH variable. This enables you to type **helix** on the command line to initiate the system.
 
+You are now ready to [create your first show](https://github.com/sashaouellet/Helix/wiki/Creating-a-Show)!
