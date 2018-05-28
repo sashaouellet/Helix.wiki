@@ -12,7 +12,7 @@ There are a few environment variables and files that need to be created prior to
 * HELIX_BIN - The directory containing the bash scripts for Helix (also downloaded from here)
 * HELIX_WORK - The directory where the **work** files live. Work files are assets/elements that are in progress and haven't been published yet.
 * HELIX_RELEASE - The directory where published files will be placed. Artists are meant to reference the necessary elements for their work from this location.
-* HELIX_CONFIG - Path to the configuration file you made earlier.
+* HELIX_CONFIG - Path to the configuration file you made earlier. Click [here](https://github.com/sashaouellet/Helix/wiki/Configuration) for help on editing the configuration file.
 * HELIX_DB - Path to the database (**.json**) file you made earlier.
 * HELIX_HELP - Path to the help text file, downloaded from here.
 
