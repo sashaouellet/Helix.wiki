@@ -11,6 +11,8 @@ Then, you can create an element using the `mke` command (type `mke -h` for help 
 Example:
 
 `mke prop aRandomTable` (Makes a prop element at the show level called aRandomTable)
+`get prop aRandomTable` (Gets the prop you just made so you can perform actions on it)
+`pwe` (Prints what element you have "gotten" and are currently working on)
 
 Note: Elements within a container (i.e. the Show, or a specific shot, etc. cannot have the same type **and** name)
 
@@ -20,3 +22,4 @@ Note: Elements within a container (i.e. the Show, or a specific shot, etc. canno
 2. In the column view, highlight the container you want to create the element under. Column 1 is Shows, Column 2 is the sequences under a show, and Column 3 is the shots under a sequence.
 3. Go to `File > New > Element`
 4. Select the name, and type from the dropdown menu. See Advanced Element Creation for information about what the **Nameless** option means.
+5. The element should now be visible in the bottom table when highlighting the container your highlighted prior to creation.
