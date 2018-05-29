@@ -45,6 +45,10 @@ These can then be retrieved with the `get` command with the same flags: `get cam
 
 Via the UI, creating a camera in this specific shot is as simple as highlighting Shot 100 in the column view prior to going to `File > New > Element`
 
+**Nameless** elements are distinct in that their files live directly underneath the element type folder, rather than being created within a element name folder. This is useful for elements that represent footage plates. Footage plates would be created on a shot-by-shot basis, and don't necessarily have to be named, since we know what they are simply by their association with that shot. This then allows us to put the entire EXR sequence (or whatever other sequence) that represents the plate element's files directly in the **plate** folder found in the [shot's folder](https://github.com/sashaouellet/Helix/wiki/Folder-Structure#shot-folder). 
+
+**Note**: Use nameless elements with care. Our example above gets quickly muddled if we decide that a shot should have multiple "nameless" plates, since all those files would now live in the same folder.
+
 ### Modifying Element Properties
 
 Modifying properties is sometimes necessary for elements to behave properly in your particular pipeline. The system attempts to setup some good defaults, but every production will be different. The main importance for modifying properties will be when you want to publish a particular element. 
