@@ -27,3 +27,16 @@ Note: Elements within a container (i.e. the Show, or a specific shot, etc. canno
 5. The element should now be visible in the bottom table when highlighting the container your highlighted prior to creation.
 
 #### Advanced Element Creation
+
+In some cases, it doesn't make sense to create elements at the show level. Take a Camera element type for example. This sort of element would probably live at the Shot level, under the shot it is used for. To do this via command line, we have to pass 2 additional flags to specify a more granular container for the element.
+
+* `--sequence (-sq) <sequenceNumber>`
+* `--shot (-s) <shotNumber>`
+
+Example:
+
+`mke camera MyCamera --sequence 400 --shot 100` (Makes a camera called MyCamera in Shot 100 of Sequence 400)
+
+`mke camera MyCamera -sq 400 -s 100` (Shorthand for the above command, achieves the same thing)
+
+Via the UI, creating a camera in this specific shot is as simple as highlighting Shot 100 in the column view prior to going to `File > New > Element`
